@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planamo — Nutrition Education Made Simple</title>
+  <meta name="description" content="Planamo makes nutrition education simple and practical. Learn how to build a balanced plate, read food labels, separate myths from facts and form healthy eating habits.">
+  <meta property="og:title" content="Planamo — Nutrition Education Made Simple">
+  <meta property="og:description" content="Evidence-informed, easy-to-follow lessons on balanced eating, food labels and everyday healthy habits.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1f3a2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%231f3a2e'/%3E%3Cpath d='M20 9c6 3 8 9 6 15-2 5-7 7-12 6 0-8 2-15 6-21z' fill='%23e0552f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a href="index.html" class="brand" aria-label="Planamo home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#1f3a2e"/>
+          <path d="M20 9c6 3 8 9 6 15-2 5-7 7-12 6 0-8 2-15 6-21z" fill="#e0552f"/>
+          <path d="M14 30c3-6 6-10 10-14" stroke="#faf6ee" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        </svg>
+        Planamo
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#learn">What you'll learn</a></li>
+        <li><a href="#labels">Food labels</a></li>
+        <li><a href="#myths">Myths</a></li>
+        <li><a href="#habits">Habits</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#join" class="btn btn-primary btn-sm">Start learning</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Nutrition education for everyday life</span>
+          <h1>Understand your food. <em>Feel the difference.</em></h1>
+          <p class="lede">Planamo turns nutrition science into clear, practical lessons, so you can build balanced meals, read labels confidently and ignore the noise of diet fads.</p>
+          <div class="hero-actions">
+            <a href="#learn" class="btn btn-primary">Explore the lessons
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#myths" class="btn btn-ghost">Bust a nutrition myth</a>
+          </div>
+          <p class="hero-note">Free to learn. No calorie obsession, no miracle foods. Just the fundamentals that work.</p>
+        </div>
+
+        <div class="plate-wrap">
+          <svg class="plate" viewBox="0 0 440 400" role="img" aria-labelledby="plateTitle plateDesc">
+            <title id="plateTitle">The balanced plate</title>
+            <desc id="plateDesc">A plate divided into vegetables (about three eighths), fruit (about one eighth), whole grains (one quarter) and protein (one quarter), with a glass of water beside it.</desc>
+            <circle cx="200" cy="200" r="182" fill="#ffffff"/>
+            <circle cx="200" cy="200" r="182" fill="none" stroke="#e6dfd0" stroke-width="2"/>
+            <circle cx="200" cy="200" r="160" fill="none" stroke="#efe9dc" stroke-width="1.5"/>
+            <g stroke="#ffffff" stroke-width="6" stroke-linejoin="round">
+              <path d="M200 200 L200 50 A150 150 0 0 1 350 200 Z" fill="#8a3d5c"/>
+              <path d="M200 200 L350 200 A150 150 0 0 1 200 350 Z" fill="#e8b33c"/>
+              <path d="M200 200 L200 350 A150 150 0 0 1 93.93 93.93 Z" fill="#2c5241"/>
+              <path d="M200 200 L93.93 93.93 A150 150 0 0 1 200 50 Z" fill="#e0552f"/>
+            </g>
+            <g font-family="Inter, sans-serif" font-weight="700" fill="#ffffff" text-anchor="middle">
+              <text x="268" y="132" font-size="17">Protein</text>
+              <text x="268" y="284" font-size="17" fill="#3d2c05">Whole</text>
+              <text x="268" y="304" font-size="17" fill="#3d2c05">grains</text>
+              <text x="122" y="236" font-size="19">Vegetables</text>
+              <text x="160" y="108" font-size="14">Fruit</text>
+            </g>
+            <!-- water glass -->
+            <g transform="translate(392 250)">
+              <path d="M-22 -70 L22 -70 L16 40 L-16 40 Z" fill="#dff0f5" stroke="#9cc6d4" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M-19 -30 L19 -30 L16 40 L-16 40 Z" fill="#9cd1e2"/>
+              <text x="0" y="64" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#2f6f8f">Water</text>
+            </g>
+          </svg>
+          <ul class="plate-legend" aria-hidden="true">
+            <li><span class="dot" style="background:#2c5241"></span>Vegetables: the biggest share</li>
+            <li><span class="dot" style="background:#e0552f"></span>Fruit: whole, colourful</li>
+            <li><span class="dot" style="background:#e8b33c"></span>Whole grains: fibre-rich</li>
+            <li><span class="dot" style="background:#8a3d5c"></span>Protein: varied sources</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY ================= -->
+    <section class="section section-alt" id="why">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Why nutrition literacy matters</span>
+          <h2>Good food choices start with good information</h2>
+          <p>Nutrition advice is everywhere, and much of it contradicts itself. We focus on the principles that experts broadly agree on, explained in plain language.</p>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <span class="pillar-num">01</span>
+            <h3>Clarity over confusion</h3>
+            <p>Learn what nutrients actually do in your body, so headlines and trends stop pulling you in different directions.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">02</span>
+            <h3>Habits over diets</h3>
+            <p>Lasting change comes from small, repeatable choices rather than strict rules you can't keep up.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">03</span>
+            <h3>Food over fear</h3>
+            <p>No food is "good" or "evil". We teach balance, variety and enjoyment as part of healthy eating.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TOPICS ================= -->
+    <section class="section" id="learn">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What you'll learn</span>
+          <h2>Six core lessons that cover the essentials</h2>
+          <p>Each lesson is short, practical and built around real meals, not lab jargon.</p>
+        </div>
+        <div class="topics">
+          <article class="card">
+            <div class="card-icon bg-forest" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.5 6"/></svg>
+            </div>
+            <h3>Macronutrients</h3>
+            <p>Carbohydrates, proteins and fats: what each one does and how to balance them.</p>
+            <ul><li>Complex vs. simple carbs</li><li>Complete & plant proteins</li><li>Unsaturated vs. saturated fats</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon bg-tomato" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.5 5 5.5.8-4 3.9.9 5.5L12 14.6 7.1 17.2 8 11.7 4 7.8 9.5 7z"/></svg>
+            </div>
+            <h3>Vitamins & Minerals</h3>
+            <p>The micronutrients your body needs in small amounts, and where to find them in everyday food.</p>
+            <ul><li>Iron, calcium & vitamin D</li><li>B-vitamins and energy</li><li>When supplements make sense</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon bg-mustard" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+            </div>
+            <h3>Reading Food Labels</h3>
+            <p>Decode serving sizes, % Daily Value and ingredient lists in under a minute.</p>
+            <ul><li>Spotting added sugars</li><li>Sodium and serving traps</li><li>Marketing claims vs. facts</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon bg-sky" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S5 10 5 14.5a7 7 0 0 0 14 0C19 10 12 2.7 12 2.7z"/></svg>
+            </div>
+            <h3>Hydration</h3>
+            <p>Why water matters, how much you might need, and smarter swaps for sugary drinks.</p>
+            <ul><li>Signs of dehydration</li><li>Drinks that add hidden sugar</li><li>Hydrating foods</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon bg-olive" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            </div>
+            <h3>Meal Planning</h3>
+            <p>Plan balanced meals on a budget, prep ahead and cut food waste without spending hours.</p>
+            <ul><li>The weekly plan template</li><li>Budget-friendly staples</li><li>Healthy snacks that satisfy</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon bg-berry" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            </div>
+            <h3>Mindful Eating</h3>
+            <p>Tune in to hunger and fullness cues, and build a calmer, more positive relationship with food.</p>
+            <ul><li>Hunger vs. appetite</li><li>Eating without distraction</li><li>Handling cravings kindly</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LABEL READER ================= -->
+    <section class="section section-alt" id="labels">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Interactive mini-lesson</span>
+          <h2>Learn to read a nutrition label</h2>
+          <p>Tap any line on the sample label to see what it means and what to look for.</p>
+        </div>
+        <div class="label-grid">
+          <div class="nutrition-label" role="group" aria-label="Sample nutrition facts label">
+            <h4>Nutrition Facts</h4>
+            <div style="border-top:1px solid #000;padding:3px 0;">8 servings per container</div>
+            <div class="nl-row" role="button" tabindex="0" data-key="serving" aria-pressed="false"><b>Serving size</b><b>1 cup (55g)</b></div>
+            <div class="nl-row thick" role="button" tabindex="0" data-key="calories" aria-pressed="false"><span><b>Calories</b></span><span class="nl-cal">230</span></div>
+            <div class="nl-row med" style="justify-content:flex-end;font-size:12px;font-weight:700;cursor:default;">% Daily Value*</div>
+            <div class="nl-row" role="button" tabindex="0" data-key="fat" aria-pressed="false"><span><b>Total Fat</b> 8g</span><b>10%</b></div>
+            <div class="nl-row indent" role="button" tabindex="0" data-key="satfat" aria-pressed="false"><span>Saturated Fat 1g</span><b>5%</b></div>
+            <div class="nl-row" role="button" tabindex="0" data-key="sodium" aria-pressed="false"><span><b>Sodium</b> 160mg</span><b>7%</b></div>
+            <div class="nl-row" role="button" tabindex="0" data-key="carbs" aria-pressed="false"><span><b>Total Carbohydrate</b> 37g</span><b>13%</b></div>
+            <div class="nl-row indent" role="button" tabindex="0" data-key="fiber" aria-pressed="false"><span>Dietary Fiber 4g</span><b>14%</b></div>
+            <div class="nl-row indent" role="button" tabindex="0" data-key="sugar" aria-pressed="false"><span>Includes 10g Added Sugars</span><b>20%</b></div>
+            <div class="nl-row thick" role="button" tabindex="0" data-key="protein" aria-pressed="false"><span><b>Protein</b> 3g</span><span></span></div>
+            <div class="nl-small">* The % Daily Value tells you how much a nutrient in a serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.</div>
+          </div>
+
+          <div>
+            <div class="label-explain" aria-live="polite" id="labelExplain">
+              <h3>Start at the top</h3>
+              <p>Labels are designed to be read top-down. Select <b>Serving size</b> first, because every number below it depends on it.</p>
+            </div>
+            <div class="label-tips">
+              <div class="label-tip"><span class="check">✓</span><p><b>The 5/20 rule:</b> 5% DV or less of a nutrient is considered low; 20% DV or more is considered high.</p></div>
+              <div class="label-tip"><span class="check">✓</span><p><b>Ingredients are listed by weight</b>, from most to least. If sugar is near the top, it's a major ingredient.</p></div>
+              <div class="label-tip"><span class="check">✓</span><p><b>Front-of-pack claims</b> like "natural" or "multigrain" are marketing. The label on the back tells the real story.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MYTHS ================= -->
+    <section class="section section-dark" id="myths">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" style="color:var(--mustard)">Myth vs. fact</span>
+          <h2>Common nutrition myths, explained</h2>
+          <p>Tap a myth to see what the evidence generally says.</p>
+        </div>
+        <div class="myths">
+          <details class="myth">
+            <summary><span class="myth-tag">Myth</span>Carbs make you gain weight.</summary>
+            <div class="myth-body"><p><strong>Fact:</strong> Weight change depends on overall energy balance and eating patterns, not on one nutrient. Fibre-rich carbohydrates such as whole grains, legumes, fruit and vegetables are part of most healthy diets. Refined carbs and added sugars are the ones worth limiting.</p></div>
+          </details>
+          <details class="myth">
+            <summary><span class="myth-tag">Myth</span>All fat is bad for you.</summary>
+            <div class="myth-body"><p><strong>Fact:</strong> Your body needs fat to absorb vitamins A, D, E and K. Unsaturated fats from nuts, seeds, olive oil and fish support heart health. Health bodies recommend limiting saturated fat and avoiding industrially produced trans fats.</p></div>
+          </details>
+          <details class="myth">
+            <summary><span class="myth-tag">Myth</span>You need detox teas or juice cleanses.</summary>
+            <div class="myth-body"><p><strong>Fact:</strong> Your liver and kidneys continuously filter and remove waste. There is little reliable evidence that commercial "detox" products remove toxins, and some can cause side effects. Water, fibre and adequate sleep support your body's own systems.</p></div>
+          </details>
+          <details class="myth">
+            <summary><span class="myth-tag">Myth</span>Fresh produce is always healthier than frozen.</summary>
+            <div class="myth-body"><p><strong>Fact:</strong> Frozen fruit and vegetables are usually frozen soon after harvest and can be just as nutritious as fresh. They're also affordable, convenient and reduce waste. Just check for added sauces, salt or sugar.</p></div>
+          </details>
+          <details class="myth">
+            <summary><span class="myth-tag">Myth</span>Everyone should take supplements.</summary>
+            <div class="myth-body"><p><strong>Fact:</strong> Most people can meet their needs through a varied diet. Some groups may benefit from specific supplements (for example, folic acid during pregnancy, vitamin B12 for those on a vegan diet, or vitamin D where sunlight is limited), but this is best decided with a healthcare professional.</p></div>
+          </details>
+          <details class="myth">
+            <summary><span class="myth-tag">Myth</span>"Sugar-free" or "low-fat" means healthy.</summary>
+            <div class="myth-body"><p><strong>Fact:</strong> Products with these claims may compensate with extra sugar, salt, refined starch or fat to keep the taste. Always check the full nutrition label and ingredient list rather than the front-of-pack claim.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PATH ================= -->
+    <section class="section" id="path">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>A simple learning path</h2>
+          <p>Go at your own pace. Each step builds on the last.</p>
+        </div>
+        <div class="path">
+          <div class="step"><h3>Learn the basics</h3><p>Short lessons on nutrients, portions and the balanced plate.</p></div>
+          <div class="step"><h3>Decode your food</h3><p>Practice reading labels and spotting marketing tricks at the store.</p></div>
+          <div class="step"><h3>Plan your meals</h3><p>Use simple templates to build a week of balanced, budget-friendly meals.</p></div>
+          <div class="step"><h3>Build the habit</h3><p>Track small daily actions until healthy choices feel automatic.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HABITS ================= -->
+    <section class="section section-alt" id="habits">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Daily check-in</span>
+          <h2>Small habits, big impact</h2>
+          <p>How many of these did you manage today? Your answers stay on this device only.</p>
+        </div>
+        <div class="habits" id="habitList">
+          <div class="habit"><input type="checkbox" id="h1"><label for="h1"><b>Ate a variety of vegetables & fruit</b><span>The WHO recommends at least 400 g (about five portions) a day.</span></label></div>
+          <div class="habit"><input type="checkbox" id="h2"><label for="h2"><b>Chose whole grains</b><span>Brown rice, oats, whole-wheat bread or millets instead of refined versions.</span></label></div>
+          <div class="habit"><input type="checkbox" id="h3"><label for="h3"><b>Drank water as my main drink</b><span>Swapping sugary drinks is one of the easiest ways to cut added sugar.</span></label></div>
+          <div class="habit"><input type="checkbox" id="h4"><label for="h4"><b>Included a protein source at meals</b><span>Beans, lentils, eggs, dairy, fish, tofu, nuts or lean meat.</span></label></div>
+          <div class="habit"><input type="checkbox" id="h5"><label for="h5"><b>Kept salt in check</b><span>The WHO suggests adults keep salt below 5 g (about a teaspoon) a day.</span></label></div>
+          <div class="habit"><input type="checkbox" id="h6"><label for="h6"><b>Ate at least one meal without screens</b><span>Slowing down helps you notice when you're comfortably full.</span></label></div>
+        </div>
+        <div class="habit-score">
+          <span id="habitText">0 of 6 habits today</span>
+          <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" aria-labelledby="habitText"><div class="meter-fill" id="habitFill"></div></div>
+          <button class="btn btn-ghost btn-sm" type="button" id="habitReset">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SIGNUP ================= -->
+    <section class="section" id="join">
+      <div class="container">
+        <div class="signup">
+          <div>
+            <h2>Get one bite-sized lesson a week</h2>
+            <p>Practical tips, myth-busting and simple recipes delivered to your inbox. No spam, unsubscribe any time.</p>
+          </div>
+          <form class="signup-form" id="signupForm" novalidate>
+            <label for="email" class="skip-link">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button type="submit" class="btn">Subscribe</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+            <p class="signup-fine">By subscribing you agree to our <a href="privacy-policy.html">Privacy Policy</a>. Content is educational and not medical advice. See our <a href="disclaimer.html">Disclaimer</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Who is Planamo for?</summary>
+            <p>Anyone who wants to understand food better: students, parents, busy professionals, home cooks and anyone tired of confusing nutrition headlines. No prior knowledge is needed.</p>
+          </details>
+          <details>
+            <summary>Is this a diet plan?</summary>
+            <p>No. Planamo is educational. We teach general principles of balanced eating so you can make informed choices. We don't prescribe diets, calorie targets or meal plans for medical conditions.</p>
+          </details>
+          <details>
+            <summary>Can I use this information to manage a health condition?</summary>
+            <p>Our content is for general education only. If you have a medical condition, food allergy, are pregnant or breastfeeding, or are considering a significant change to your diet, please consult a doctor or registered dietitian. Read our <a href="disclaimer.html">full disclaimer</a>.</p>
+          </details>
+          <details>
+            <summary>Where does your information come from?</summary>
+            <p>We base our lessons on widely accepted guidance from public health organisations such as the World Health Organization and national dietary guidelines, and we review content periodically as evidence evolves.</p>
+          </details>
+          <details>
+            <summary>Do you sell supplements or products?</summary>
+            <p>No. Our lessons are not tied to any product, and we don't sell supplements. If that ever changes, we will clearly disclose it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#2c5241"/><path d="M20 9c6 3 8 9 6 15-2 5-7 7-12 6 0-8 2-15 6-21z" fill="#e0552f"/></svg>
+            Planamo
+          </a>
+          <p>Clear, practical nutrition education for everyday life.</p>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <ul>
+            <li><a href="#learn">Core lessons</a></li>
+            <li><a href="#labels">Food labels</a></li>
+            <li><a href="#myths">Myths vs. facts</a></li>
+            <li><a href="#habits">Daily habits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+            <li><a href="mailto:contact@planamo.com">contact@planamo.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-disclaimer">The content on this website is for general educational purposes only and is not a substitute for professional medical advice, diagnosis or treatment. Always seek the advice of a qualified healthcare provider with any questions about your health or diet.</p>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Planamo. All rights reserved.</span>
+        <span><a href="privacy-policy.html">Privacy</a> · <a href="disclaimer.html">Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Label reader
+    const labelInfo = {
+      serving:  ['Serving size', 'All the numbers on the label refer to <b>one serving</b>, not the whole package. If you eat two cups, double everything below. Compare the serving size with how much you actually eat.'],
+      calories: ['Calories', 'Calories measure the energy in one serving. Needs vary with age, size and activity level. Use this number to compare similar products, not as a strict target.'],
+      fat:      ['Total fat', 'Includes all types of fat. Focus less on the total and more on the <b>type</b>: favour unsaturated fats and limit saturated and trans fats.'],
+      satfat:   ['Saturated fat', 'Diets high in saturated fat are linked with higher LDL cholesterol. At 5% DV, this serving is considered <b>low</b> under the 5/20 rule.'],
+      sodium:   ['Sodium', 'Most dietary sodium comes from packaged and restaurant foods, not the salt shaker. Look for 5% DV or less when choosing everyday staples.'],
+      carbs:    ['Total carbohydrate', 'Includes starch, fibre and sugars. Look at the lines beneath it to judge carbohydrate <b>quality</b>: more fibre and fewer added sugars is better.'],
+      fiber:    ['Dietary fibre', 'Fibre supports digestion, helps you feel full and is linked with heart health. Most people eat less than recommended, so a higher % DV is a good sign.'],
+      sugar:    ['Added sugars', 'Sugars added during processing (not those naturally in fruit or milk). At 20% DV, this serving is <b>high</b>. The WHO recommends keeping free sugars below 10% of daily energy.'],
+      protein:  ['Protein', 'Protein builds and repairs tissue. A % DV is often not listed for adults. This product is a modest source, so you could pair it with yoghurt, milk, nuts or eggs.']
+    };
+    const explain = document.getElementById('labelExplain');
+    const rows = document.querySelectorAll('.nl-row[data-key]');
+    function selectRow(row) {
+      rows.forEach(r => r.setAttribute('aria-pressed', 'false'));
+      row.setAttribute('aria-pressed', 'true');
+      const [title, body] = labelInfo[row.dataset.key];
+      explain.innerHTML = `<h3>${title}</h3><p>${body}</p>`;
+    }
+    rows.forEach(row => {
+      row.addEventListener('click', () => selectRow(row));
+      row.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectRow(row); }
+      });
+    });
+
+    // Habit tracker (stored locally, resets each day)
+    const today = new Date().toISOString().slice(0, 10);
+    const boxes = document.querySelectorAll('#habitList input');
+    const fill = document.getElementById('habitFill');
+    const text = document.getElementById('habitText');
+    const meter = fill.parentElement;
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem('planamoHabits')) || {}; } catch (e) {}
+    if (saved.date !== today) saved = { date: today, checked: [] };
+    boxes.forEach(b => { b.checked = saved.checked.includes(b.id); });
+    function updateHabits() {
+      const done = [...boxes].filter(b => b.checked);
+      fill.style.width = (done.length / boxes.length * 100) + '%';
+      meter.setAttribute('aria-valuenow', done.length);
+      text.textContent = done.length === boxes.length
+        ? 'All 6 habits today. Great work!'
+        : `${done.length} of ${boxes.length} habits today`;
+      try { localStorage.setItem('planamoHabits', JSON.stringify({ date: today, checked: done.map(b => b.id) })); } catch (e) {}
+    }
+    boxes.forEach(b => b.addEventListener('change', updateHabits));
+    document.getElementById('habitReset').addEventListener('click', () => { boxes.forEach(b => b.checked = false); updateHabits(); });
+    updateHabits();
+
+    // Newsletter form (front-end only: connect to your email provider)
+    document.getElementById('signupForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const email = document.getElementById('email');
+      const msg = document.getElementById('formMsg');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+        msg.textContent = 'Please enter a valid email address.';
+        email.focus();
+        return;
+      }
+      msg.textContent = "Thanks! You're on the list. Your first lesson is on its way.";
+      email.value = '';
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
